@@ -32,14 +32,14 @@
                     @foreach($unites as $u)
                         <div class="col-md-6 col-lg-6 col-xl-3">
                             <div class="service-item">
-                                <img src="imgHub/couture.png" class="img-fluid w-100" alt="logo {{ $u['nom']}}">
+                                <img src="https://ard.ofoodsn.com/storage/{{ $u['logo'] }}" class="img-fluid w-100" alt="logo {{ $u['nom']}}">
                                 <div class="service-link">
-                                    <a href="#" class="h5 mb-0 ">{{ $u['nom']}}</a>
+                                    <a href="{{ route('produits/{id}', $u['id']) }}" class="h5 mb-0">{{ $u['nom']}}</a>
                                 </div>
                             </div>
                         </div>
                     @endforeach
-                    <div class="col-md-6 col-lg-6 col-xl-3">
+                    <!--<div class="col-md-6 col-lg-6 col-xl-3">
                         <div class="service-item">
                             <img src="imgHub/couture.png" class="img-fluid w-100" alt="Image">
                             <div class="service-link">
@@ -63,7 +63,7 @@
                             </div>
                         </div>
                     </div>
-                      <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
                         <div class="service-item">
                             <img src="imgHUB/esthetique.png" class="img-fluid w-100" alt="Image">
                             <div class="service-link">
@@ -71,8 +71,7 @@
                             </div>
                         </div>
                     </div>
-
-                      <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
                         <div class="service-item">
                             <img src="ImgHub/magazin.png" class="img-fluid w-100" alt="Image">
                             <div class="service-link">
@@ -80,7 +79,6 @@
                             </div>
                         </div>
                     </div>
-
                     <div class="col-md-6 col-lg-6 col-xl-3">
                         <div class="service-item">
                             <img src="imgHub/Halieutique.png" class="img-fluid w-100" alt="Image">
@@ -89,7 +87,6 @@
                             </div>
                         </div>
                     </div>
-
                     <div class="col-md-6 col-lg-6 col-xl-3">
                         <div class="service-item">
                             <img src="imgHub/Halieutique.png" class="img-fluid w-100" alt="Image">
@@ -97,7 +94,7 @@
                                 <a href="#" class="h5 mb-0">Unité 8</a>
                             </div>
                         </div>
-                    </div>
+                    </div>-->
                 
                     <div class="col-12">
                         <div class="d-flex align-items-center justify-content-center">

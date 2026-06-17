@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -17,8 +18,17 @@ Route::get('/boutique', function () {
     $unites = json_decode($response, true);
 
     return view('home.boutique', compact('unites'));
-
 })->name('boutique');
+
+
+Route::get('/produits/{id}', function($id) {
+    $response = Http::get("http://ard.ofoodsn.com/api/produits/$id");
+    $produits = $response->json();
+
+    return view('home.produit', compact('produits'));
+
+})->name('produits/{id}');
+
 
 Route::get('/service', function () {
     return view('home.service');
